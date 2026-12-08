@@ -254,8 +254,8 @@ const navLinks = [
   // Contact section details. Leave a value empty ("") to hide that row.
   const contactInfo = {
     email: "", // TODO: your public email, e.g. "you@example.com"
-    linkedin: "", // TODO: your LinkedIn profile URL
-    github: "https://github.com/Eirage-Abid",
+    linkedin: "https://www.linkedin.com/in/eirage-abid-a16943234",
+    github: "https://github.com/Eirage-Abid?tab=repositories",
     location: "", // TODO: e.g. "Islamabad, Pakistan"
   };
 
