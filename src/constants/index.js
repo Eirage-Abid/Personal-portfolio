@@ -1,3 +1,8 @@
+// Images in src/ must be imported so Vite bundles them into the production build
+import serenessaBanner from "../assets/work-experience/serenessa-banner.png";
+import textTreasureBanner from "../assets/work-experience/text-treasure-showcase.png";
+import recorveaBanner from "../assets/work-experience/recorvea-banner-dark.png";
+
 const navLinks = [
     {
       name: "Work",
@@ -273,7 +278,7 @@ const navLinks = [
       id: 1,
       title: "Serenessa - Women's Safety App",
       subtitle: "Serenessa aims to empower women by providing real-time protection, safe zone monitoring, community-driven awareness, and secure communication with emergency contacts.",
-      thumbnail: "src/assets/work-experience/serenessa-banner.png",
+      thumbnail: serenessaBanner,
       githubLink: "https://github.com/Eirage-Abid/serenessa_first_versionn",
       aspect: 1920 / 1080,
     },
@@ -281,7 +286,7 @@ const navLinks = [
       id: 2,
       title: "Text Treasure - E-book Library",
       subtitle: "A modern, distraction-free e-book discovery and reading platform with reading progress tracking, a personal PDF library, bookmarks, and a clean in-app book viewer, powered by Flutter and Firebase.",
-      thumbnail: "src/assets/work-experience/text-treasure-showcase.png",
+      thumbnail: textTreasureBanner,
       githubLink: "https://github.com/Eirage-Abid/text_treasure_first_version",
       aspect: 2400 / 1200,
     },
@@ -297,7 +302,7 @@ const navLinks = [
       id: 4,
       title: "Recorvea - Dental Clinical Records App",
       subtitle: "A digital workspace for dentists: register patients through a guided step-by-step flow, capture medical history, BPE scores and FDI tooth charts, collect signed informed consent, and track practice insights from one dashboard.",
-      thumbnail: "src/assets/work-experience/recorvea-banner-dark.png",
+      thumbnail: recorveaBanner,
       githubLink: "https://github.com/Eirage-Abid/recorvea", // TODO: confirm repo URL
       aspect: 2400 / 1350,
     },
